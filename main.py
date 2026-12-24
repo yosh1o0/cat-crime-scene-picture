@@ -155,6 +155,7 @@ def draw():
     poly([(462, 0), (562, 0), (880, 1024), (144, 1024)], C("fff3cf"), 0.14)
     ellipse(512, 905, 470, 130, C("ffe9b0"), 0.20)      # pool of light
     ellipse(512, 895, 380, 100, C("fff3cf"), 0.16)
+    arc(512, 895, 392, 12, 168, 6, C("ffe9b0"), 0.45)  # spotlight pool rim
     # floor boards
     rect(0, 780, W, 6, C("000000"), 0.35)
     for y in (860, 940):
@@ -268,6 +269,7 @@ def draw():
     line(495, 545, 460, 612, 16, C("2f6fd0"))
     ellipse(460, 632, 30, 30, INK); ellipse(460, 632, 24, 24, C("ffd94d"))
     paw(460, 636, 0.62, C("d99a16"))
+    ellipse(450, 620, 7, 7, WHITE, 0.9)                  # medal glint
 
     # ---- overturned flowerpot under the paw ----
     pot = C("c65b3a"); pot_d = C("9c4225")
